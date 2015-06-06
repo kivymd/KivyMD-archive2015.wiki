@@ -1,4 +1,5 @@
 Welcome to the KivyMD wiki!
 
-Coding style
-Roadmap
+[[Coding style|Coding-style]]
+
+[[Roadmap|Roadmap]]
