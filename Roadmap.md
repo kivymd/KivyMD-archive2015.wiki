@@ -25,7 +25,7 @@
 * [Grids (particularly, tiles and its base components for reuse; Grids are just dynamically sized GridLayouts inside a ScrollView)](http://www.google.com/design/spec/components/grid-lists.html)
 * [Lists: Controls](http://www.google.com/design/spec/components/lists-controls.html)
 * [Discrete slider](http://www.google.com/design/spec/components/sliders.html#sliders-discrete-slider)
-* [Snackbars & toasts](http://www.google.com/design/spec/components/snackbars-toasts.html)
+* ~~[Snackbars & toasts](http://www.google.com/design/spec/components/snackbars-toasts.html)~~ Completed!
 * [Swipe to refresh on Lists](http://www.google.com/design/spec/patterns/swipe-to-refresh.html)
 
 ## Version 1.0
