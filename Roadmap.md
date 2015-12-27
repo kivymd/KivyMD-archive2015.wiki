@@ -2,11 +2,11 @@
 
 ## Version 0.5
 
-* [~~Bottom sheets~~](http://www.google.com/design/spec/components/bottom-sheets.html)
+* [~~Bottom sheets~~](http://www.google.com/design/spec/components/bottom-sheets.html) Completed!
 * [Buttons](http://www.google.com/design/spec/components/buttons.html)
 * [Buttons: Floating Action Button](http://www.google.com/design/spec/components/buttons-floating-action-button.html)
 * [Dialogs](http://www.google.com/design/spec/components/dialogs.html)
-* [~~Lists~~](http://www.google.com/design/spec/components/lists.html)
+* [~~Lists~~](http://www.google.com/design/spec/components/lists.html) Completed!
 * [Menus](http://www.google.com/design/spec/components/menus.html)
 * [Progress & activity indicators](http://www.google.com/design/spec/components/progress-activity.html)
 * [Selection controls](http://www.google.com/design/spec/components/selection-controls.html)
