@@ -3,9 +3,9 @@
 ## Version 0.5
 
 * [~~Bottom sheets~~](http://www.google.com/design/spec/components/bottom-sheets.html) Completed!
-* [Buttons](http://www.google.com/design/spec/components/buttons.html)
-* [Buttons: Floating Action Button](http://www.google.com/design/spec/components/buttons-floating-action-button.html)
-* [Dialogs](http://www.google.com/design/spec/components/dialogs.html)
+* [~~Buttons~~](http://www.google.com/design/spec/components/buttons.html) Completed!
+* [~~Buttons: Floating Action Button~~](http://www.google.com/design/spec/components/buttons-floating-action-button.html) Completed!
+* [~~Dialogs~~](http://www.google.com/design/spec/components/dialogs.html) Completed!
 * [~~Lists~~](http://www.google.com/design/spec/components/lists.html) Completed!
 * [Menus](http://www.google.com/design/spec/components/menus.html)
 * [Progress & activity indicators](http://www.google.com/design/spec/components/progress-activity.html)
@@ -18,7 +18,7 @@
 
 ## Version 0.9
 
-* [Cards](http://www.google.com/design/spec/components/cards.html)
+* [~~Cards~~](http://www.google.com/design/spec/components/cards.html) Completed!
 * [Chips](http://www.google.com/design/spec/components/chips.html)
 * [Grids (particularly, tiles and its base components for reuse; Grids are just dynamically sized GridLayouts inside a ScrollView)](http://www.google.com/design/spec/components/grid-lists.html)
 * [Lists: Controls](http://www.google.com/design/spec/components/lists-controls.html)
