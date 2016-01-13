@@ -7,7 +7,7 @@
 * [~~Buttons: Floating Action Button~~](http://www.google.com/design/spec/components/buttons-floating-action-button.html) Completed!
 * [~~Dialogs~~](http://www.google.com/design/spec/components/dialogs.html) Completed!
 * [~~Lists~~](http://www.google.com/design/spec/components/lists.html) Completed!
-* [Menus](http://www.google.com/design/spec/components/menus.html)
+* [~~Menus~~](http://www.google.com/design/spec/components/menus.html) Completed!
 * [Progress & activity indicators](http://www.google.com/design/spec/components/progress-activity.html)
 * [Selection controls](http://www.google.com/design/spec/components/selection-controls.html)
 * [Continuous slider](http://www.google.com/design/spec/components/sliders.html#sliders-continuous-slider)
